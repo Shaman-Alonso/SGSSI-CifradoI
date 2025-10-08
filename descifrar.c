@@ -72,6 +72,7 @@ void sustituir(char *txt, char *descTxt, NuevoAbece na[]){
            scanf(" %c", &e);
         } while(tolower(e) != 's' && tolower(e) != 'n');
     }
+    imprimirNA(na);
 }
 //===================================Descifrar con NuevoAbece===================================
 void descifrarTexto(char *txt, char *descTxt, NuevoAbece na[]){
